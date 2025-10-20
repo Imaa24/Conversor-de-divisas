@@ -1,4 +1,4 @@
-package com.conversor;
+package src.com.conversor;
 
 import javax.swing.SwingUtilities;
 import src.com.conversor.vista.VentanaPrincipal;

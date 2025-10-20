@@ -1,4 +1,4 @@
-package com.conversor;
+package src.com.conversor;
 
 import src.com.conversor.vista.MenuConsola;
 
